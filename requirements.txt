@@ -1,4 +1,4 @@
-pytest
+pytest==7.4.4
 grpcio_tools==1.41.0
 wrapt==1.13.2
 requests==2.26.0
@@ -9,7 +9,6 @@ aiohttp==3.7.4
 celery==5.1.2
 contextvars==2.4
 Django==3.2.8
-requests==2.18.4
 # checkov:skip=CVE-2024-35195: MY PERSONAL REASON
 elasticsearch==7.15.1
 Flask==2.0.2
@@ -30,7 +29,7 @@ sanic==21.9.1
 tornado==6.1
 Werkzeug==2.0.2
 yarl==1.7.0
-mysqlclient==2.1.0
+#mysqlclient==2.1.0
 fastapi==0.70.1
 uvicorn==0.16.0
 gunicorn==20.1.0
